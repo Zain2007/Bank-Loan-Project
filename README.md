@@ -17,7 +17,7 @@ To manage lending growth and credit risk, the bank needed a single reporting sol
 Every page shares a top KPI banner tracking **Overall**, **MTD (Dec 2021)**, and **MoM %** metrics:
 
 ### 1. Summary — *Executive Health & Risk*
-[dashboard_images/summary.png]
+[https://raw.githubusercontent.com/Zain2007/Bank-Loan-Project/main/dashboard_images/summary.png]
 
 * **5 Core KPI Cards:** Total Loan Applications, Total Funded Amount, Total Amount Received, Avg. Interest Rate, and Avg. DTI.
 
@@ -28,7 +28,7 @@ Every page shares a top KPI banner tracking **Overall**, **MTD (Dec 2021)**, and
 * **Slicers:** `Purpose`, `State`, `Grade`.
 
 ### 2. Overview — *Trends & Borrower Segmentation*
-[dashboard_images/overview.png]
+[https://raw.githubusercontent.com/Zain2007/Bank-Loan-Project/main/dashboard_images/overview.png]
 
 Includes a dynamic **`Select Measure`** switcher to toggle all visuals between **Applications**, **Funded Amount**, and **Amount Received**:
 
@@ -45,7 +45,7 @@ Includes a dynamic **`Select Measure`** switcher to toggle all visuals between *
 * **Slicers:** `Good v Bad Loan`, `State`, `Grade`.
 
 ### 3. Details — *Loan-Level Audit Grid*
-[dashboard_images/details.png]
+[https://raw.githubusercontent.com/Zain2007/Bank-Loan-Project/main/dashboard_images/details.png]
 
 * A searchable, filterable table displaying individual loan records (`Loan ID`, `Purpose`, `Home Ownership`, `Grade`, `Sub-Grade`, `Issue Date`, `Funded Amount`, `Interest Rate`, `Installment`, `Total Payment`).
 
